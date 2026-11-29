@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Mine
+data/DIV2K_valid_HR/*
+data/DIV2K_valid_LR_x8/*
