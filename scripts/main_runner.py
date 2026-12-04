@@ -52,7 +52,8 @@ METHODS = {
 #               method_final.png
 #               
 
-    
+os.makedirs("results/scores", exist_ok=True)
+os.makedirs("results/history", exist_ok=True)    
 
 
 for image_id in IMG_IDS:
@@ -97,8 +98,8 @@ for image_id in IMG_IDS:
             print(row)
 
             # saving best and final images created
-            # np_to_pil(best).save(f"{folder}/{name}_best.png")
-            # np_to_pil(final).save(f"{folder}/{name}_final.png")
+            np_to_pil(best).save(f"{folder}/{name}_best.png")
+            np_to_pil(final).save(f"{folder}/{name}_final.png")
 
             # saving history of iterations,  as [iteration, loss, psnr] for every scale and condition
             for iteration, loss, psnr_ in history:
